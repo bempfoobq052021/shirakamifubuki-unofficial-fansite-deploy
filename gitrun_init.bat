@@ -1,0 +1,1 @@
+echo "# shirakamifubuki-unofficial-fansite-deploy" >> README.mdecho offgit initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/bempfoobq052021/shirakamifubuki-unofficial-fansite-deploy.gitgit push -u origin main
